@@ -1,11 +1,7 @@
-# Image Editor
+# image-editor
 
-Preview images and apply browser-based visual filters.
+🚀 **Live Demo:** https://arnabdas789.github.io/image-editor/
 
-**Developer:** Arnab Das
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/image-editor/)
 
-## Run locally
-Open `index.html` in your browser.
-
-## Live Demo
-https://arnabdas789.github.io/image-editor/
+image-editor built with HTML, CSS and JavaScript by Arnab Das.
